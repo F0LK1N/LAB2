@@ -1,6 +1,4 @@
+.vs/
 bin/
 obj/
-.vs/
 *.user
-*.suo
-shop.log
