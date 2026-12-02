@@ -1,0 +1,14 @@
+C:\Users\m\Desktop\laba2\Adapter\bin\Debug\net10.0-windows\Adapter.exe
+C:\Users\m\Desktop\laba2\Adapter\bin\Debug\net10.0-windows\Adapter.deps.json
+C:\Users\m\Desktop\laba2\Adapter\bin\Debug\net10.0-windows\Adapter.runtimeconfig.json
+C:\Users\m\Desktop\laba2\Adapter\bin\Debug\net10.0-windows\Adapter.dll
+C:\Users\m\Desktop\laba2\Adapter\bin\Debug\net10.0-windows\Adapter.pdb
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\Adapter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\Adapter.AssemblyInfoInputs.cache
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\Adapter.AssemblyInfo.cs
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\Adapter.csproj.CoreCompileInputs.cache
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\Adapter.dll
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\refint\Adapter.dll
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\Adapter.pdb
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\Adapter.genruntimeconfig.cache
+C:\Users\m\Desktop\laba2\Adapter\obj\Debug\net10.0-windows\ref\Adapter.dll

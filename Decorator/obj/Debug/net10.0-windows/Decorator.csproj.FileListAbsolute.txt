@@ -1,0 +1,14 @@
+C:\Users\m\Desktop\laba2\Decorator\bin\Debug\net10.0-windows\Decorator.exe
+C:\Users\m\Desktop\laba2\Decorator\bin\Debug\net10.0-windows\Decorator.deps.json
+C:\Users\m\Desktop\laba2\Decorator\bin\Debug\net10.0-windows\Decorator.runtimeconfig.json
+C:\Users\m\Desktop\laba2\Decorator\bin\Debug\net10.0-windows\Decorator.dll
+C:\Users\m\Desktop\laba2\Decorator\bin\Debug\net10.0-windows\Decorator.pdb
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\Decorator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\Decorator.AssemblyInfoInputs.cache
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\Decorator.AssemblyInfo.cs
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\Decorator.csproj.CoreCompileInputs.cache
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\Decorator.dll
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\refint\Decorator.dll
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\Decorator.pdb
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\Decorator.genruntimeconfig.cache
+C:\Users\m\Desktop\laba2\Decorator\obj\Debug\net10.0-windows\ref\Decorator.dll

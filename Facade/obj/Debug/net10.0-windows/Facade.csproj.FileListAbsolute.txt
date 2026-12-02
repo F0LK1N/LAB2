@@ -1,0 +1,14 @@
+C:\Users\m\Desktop\laba2\Facade\bin\Debug\net10.0-windows\Facade.exe
+C:\Users\m\Desktop\laba2\Facade\bin\Debug\net10.0-windows\Facade.deps.json
+C:\Users\m\Desktop\laba2\Facade\bin\Debug\net10.0-windows\Facade.runtimeconfig.json
+C:\Users\m\Desktop\laba2\Facade\bin\Debug\net10.0-windows\Facade.dll
+C:\Users\m\Desktop\laba2\Facade\bin\Debug\net10.0-windows\Facade.pdb
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\Facade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\Facade.AssemblyInfoInputs.cache
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\Facade.AssemblyInfo.cs
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\Facade.csproj.CoreCompileInputs.cache
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\Facade.dll
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\refint\Facade.dll
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\Facade.pdb
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\Facade.genruntimeconfig.cache
+C:\Users\m\Desktop\laba2\Facade\obj\Debug\net10.0-windows\ref\Facade.dll

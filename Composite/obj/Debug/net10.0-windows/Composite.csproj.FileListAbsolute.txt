@@ -1,0 +1,14 @@
+C:\Users\m\Desktop\laba2\Composite\bin\Debug\net10.0-windows\Composite.exe
+C:\Users\m\Desktop\laba2\Composite\bin\Debug\net10.0-windows\Composite.deps.json
+C:\Users\m\Desktop\laba2\Composite\bin\Debug\net10.0-windows\Composite.runtimeconfig.json
+C:\Users\m\Desktop\laba2\Composite\bin\Debug\net10.0-windows\Composite.dll
+C:\Users\m\Desktop\laba2\Composite\bin\Debug\net10.0-windows\Composite.pdb
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\Composite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\Composite.AssemblyInfoInputs.cache
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\Composite.AssemblyInfo.cs
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\Composite.csproj.CoreCompileInputs.cache
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\Composite.dll
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\refint\Composite.dll
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\Composite.pdb
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\Composite.genruntimeconfig.cache
+C:\Users\m\Desktop\laba2\Composite\obj\Debug\net10.0-windows\ref\Composite.dll

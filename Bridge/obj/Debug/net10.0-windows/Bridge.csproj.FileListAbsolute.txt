@@ -1,0 +1,14 @@
+C:\Users\m\Desktop\laba2\Bridge\bin\Debug\net10.0-windows\Bridge.exe
+C:\Users\m\Desktop\laba2\Bridge\bin\Debug\net10.0-windows\Bridge.deps.json
+C:\Users\m\Desktop\laba2\Bridge\bin\Debug\net10.0-windows\Bridge.runtimeconfig.json
+C:\Users\m\Desktop\laba2\Bridge\bin\Debug\net10.0-windows\Bridge.dll
+C:\Users\m\Desktop\laba2\Bridge\bin\Debug\net10.0-windows\Bridge.pdb
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\Bridge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\Bridge.AssemblyInfoInputs.cache
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\Bridge.AssemblyInfo.cs
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\Bridge.csproj.CoreCompileInputs.cache
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\Bridge.dll
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\refint\Bridge.dll
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\Bridge.pdb
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\Bridge.genruntimeconfig.cache
+C:\Users\m\Desktop\laba2\Bridge\obj\Debug\net10.0-windows\ref\Bridge.dll

@@ -1,0 +1,14 @@
+C:\Users\m\Desktop\laba2\Flyweight\bin\Debug\net10.0-windows\Flyweight.exe
+C:\Users\m\Desktop\laba2\Flyweight\bin\Debug\net10.0-windows\Flyweight.deps.json
+C:\Users\m\Desktop\laba2\Flyweight\bin\Debug\net10.0-windows\Flyweight.runtimeconfig.json
+C:\Users\m\Desktop\laba2\Flyweight\bin\Debug\net10.0-windows\Flyweight.dll
+C:\Users\m\Desktop\laba2\Flyweight\bin\Debug\net10.0-windows\Flyweight.pdb
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\Flyweight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\Flyweight.AssemblyInfoInputs.cache
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\Flyweight.AssemblyInfo.cs
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\Flyweight.csproj.CoreCompileInputs.cache
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\Flyweight.dll
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\refint\Flyweight.dll
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\Flyweight.pdb
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\Flyweight.genruntimeconfig.cache
+C:\Users\m\Desktop\laba2\Flyweight\obj\Debug\net10.0-windows\ref\Flyweight.dll
